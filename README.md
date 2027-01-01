@@ -47,7 +47,7 @@ Validates and deduplicates fictional postings, retrieves candidates using TF-IDF
 
 Python · SQL · C · JavaScript · scikit-learn · PyTorch · FastAPI · LangChain · FAISS · GitHub Actions · Docker
 
-The repositories include setup instructions, documented experiments, source and tests. All nine executable projects have recorded successful CI runs; eight include validated Docker builds. Metrics are specific to their documented datasets and tests, not production performance. [Architecture overview](https://github.com/varunburma01/portfolio-project-roadmap/blob/main/ARCHITECTURE.md)
+The repositories include setup instructions, documented experiments, source and tests. All nine executable projects have recorded successful CI runs; eight include validated Docker builds. The January 2027 audit adds edge-case checks, project-specific guides and clearer separation between current and legacy implementations. See each project Actions page for the latest run. Metrics are specific to their documented datasets and tests, not production performance. [Architecture overview](https://github.com/varunburma01/portfolio-project-roadmap/blob/main/ARCHITECTURE.md)
 
 ## Education
 
@@ -56,4 +56,4 @@ The repositories include setup instructions, documented experiments, source and 
 
 ## Project context
 
-These are educational portfolio demonstrations and coursework-inspired reconstructions developed with AI assistance. The linked evidence reflects actual project runs; personal reproduction and contributions should be assessed separately. Repositories are private pending review.
+These are educational portfolio demonstrations and coursework-inspired reconstructions developed with AI assistance. The linked evidence reflects actual project runs; personal reproduction and contributions should be assessed separately. All eleven repositories are public. The roadmap distinguishes implemented demos from future proposals.
