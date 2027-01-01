@@ -1,27 +1,59 @@
-# Hi, I’m Varun Burma
+# Varun Burma
 
-**M.S. Computer Science | Entry-level AI & Machine Learning Engineering**
+**Computer Science (M.S.) | Entry-level AI & Machine Learning Engineering**
 
-I recently completed my master’s in Computer Science at Rivier University and am based in Beaverton, Oregon. My interests include machine learning, retrieval systems, model evaluation and practical API development. This portfolio brings together educational prototypes and coursework-inspired demonstrations.
+Beaverton, Oregon · [LinkedIn](https://www.linkedin.com/in/varun-burma-051061337)
 
-## Selected projects
+I am a recent computer science graduate interested in machine learning systems, information retrieval and reliable software. This portfolio brings together projects that explore classification, ranking, API development and reproducible evaluation. I am seeking entry-level opportunities where I can deepen these skills and contribute to practical solutions.
 
-| Project | Focus | Evidence |
+## Featured projects
+
+### [Security knowledge retrieval and triage](https://github.com/varunburma01/security-ai-triage-system)
+
+Classifies fictional security alerts, retrieves relevant runbook entries and routes uncertain cases to manual review. The pipeline combines TF-IDF, logistic regression, FAISS, LangChain and FastAPI.
+
+- **96.875% classification accuracy** and **100% recall@3** on the recorded 160-record synthetic holdout.
+- **31/31 full-backend tests** passed in the January 2027 CI run.
+- [Implementation and limitations](https://github.com/varunburma01/security-ai-triage-system/blob/main/README.md) · [Verified CI evidence](https://github.com/varunburma01/security-ai-triage-system/actions/runs/53166984084)
+
+### [Telemetry classification and model robustness](https://github.com/varunburma01/deep-learning-telemetry-classification)
+
+A PyTorch 1D CNN compares clean signal classification with controlled noise and missing readings. A separate logistic regression benchmark evaluates real UCI office sensor observations.
+
+- **95.33% clean holdout accuracy** (300 synthetic test windows); earlier controlled corruption experiment: 79.0%.
+- Separate real-data benchmark: **97.71% and 98.51% accuracy** on two source-provided test sets, with 20,560 observations across all splits.
+- [CNN experiment](https://github.com/varunburma01/deep-learning-telemetry-classification/blob/main/README.md) · [Real-data report](https://github.com/varunburma01/deep-learning-telemetry-classification/blob/main/EXTERNAL_BENCHMARK.md) · [Verified benchmark run](https://github.com/varunburma01/deep-learning-telemetry-classification/actions/runs/53168098657)
+
+### [Context-aware job recommendation](https://github.com/varunburma01/job-search-recommendation-engine)
+
+Validates and deduplicates fictional postings, retrieves candidates using TF-IDF and FAISS, and ranks them using job preferences and skill overlap.
+
+- **NDCG@5: 0.960** versus **0.665** for the title-only baseline on 16 authored evaluation profiles.
+- **18 automated tests** cover ingestion, ranking and constraints.
+- [Ranking method and evidence](https://github.com/varunburma01/job-search-recommendation-engine/blob/main/README.md) · [CI runs](https://github.com/varunburma01/job-search-recommendation-engine/actions)
+
+## Additional projects
+
+| Project | What it demonstrates | Recorded evidence |
 | --- | --- | --- |
-| [Security AI Triage](https://github.com/varunburma01/security-ai-triage-system) | Classification, retrieval, FastAPI | Recorded synthetic evaluation: 96.875% accuracy; 100% recall@3 |
-| [Telemetry Classification](https://github.com/varunburma01/deep-learning-telemetry-classification) | PyTorch 1D CNN, robustness | Recorded synthetic holdout: 95.3% clean accuracy; 79% perturbed |
-| [Job Recommendation](https://github.com/varunburma01/job-search-recommendation-engine) | TF-IDF, ranking, data quality | Synthetic relevance judgments: NDCG@5 0.960 |
-| [Sleep Quality Prediction](https://github.com/varunburma01/sleep-quality-prediction) | Regression, baseline comparison | Small exploratory external CSV holdout; documented limits |
-| [Healthcare Workflows](https://github.com/varunburma01/healthcare-ai-workflows) | Confirmation-gated simulation | Fictional administrative workflow tests |
+| [Sleep quality prediction](https://github.com/varunburma01/sleep-quality-prediction) | Regression, grouped holdout, baseline evaluation | 70.3% lower MAE than median baseline on a small exploratory holdout |
+| [Sleep wellness assistant](https://github.com/varunburma01/ai-sleep-wellness-assistant) | Conversation state and provider error handling | 50 offline mocked software checks passed |
+| [Healthcare workflow simulator](https://github.com/varunburma01/healthcare-ai-workflows) | Confirmation-gated fictional scheduling and policy lookup | 14 software tests passed |
+| [Hospital database](https://github.com/varunburma01/hospital-database-management) | Relational schema, constraints, SQL reporting | 7 tables; 12 checks passed |
+| [Algorithm runtime analysis](https://github.com/varunburma01/algorithm-runtime-analysis) | C, operation counting, CPU-time benchmarking | 4 validation checks passed |
+| [Multimedia portfolio website](https://github.com/varunburma01/multimedia-portfolio-website) | Responsive HTML/CSS and JavaScript interactions | 13 JavaScript tests passed |
 
-Each project includes setup instructions, tests and experimental limitations. The repositories are private pending review. Development has included AI assistance, and the projects are educational demonstrations rather than production systems.
+## Engineering and reproducibility
 
-## Technical focus
 Python · SQL · C · JavaScript · scikit-learn · PyTorch · FastAPI · LangChain · FAISS · GitHub Actions · Docker
 
-## Education
-- M.S. Computer Science, Rivier University — December 2026
-- B.Tech. Computer Science and Engineering, CMR College of Engineering & Technology — June 2024
+The repositories include setup instructions, documented experiments, source and tests. All nine executable projects have recorded successful CI runs; eight include validated Docker builds. Metrics are specific to their documented datasets and tests, not production performance. [Architecture overview](https://github.com/varunburma01/portfolio-project-roadmap/blob/main/ARCHITECTURE.md)
 
-## Connect
-[LinkedIn](https://www.linkedin.com/in/varun-burma-051061337)
+## Education
+
+- **Rivier University** — M.S. Computer Science, December 2026
+- **CMR College of Engineering & Technology** — B.Tech. Computer Science and Engineering, June 2024
+
+## Project context
+
+These are educational portfolio demonstrations and coursework-inspired reconstructions developed with AI assistance. The linked evidence reflects actual project runs; personal reproduction and contributions should be assessed separately. Repositories are private pending review.
