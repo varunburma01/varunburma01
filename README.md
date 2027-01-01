@@ -2,7 +2,7 @@
 
 **M.S. Computer Science | Entry-level AI & Machine Learning Engineering**
 
-Based in Beaverton, Oregon. I am building practical skills in machine learning, information retrieval, API development and reproducible evaluation. My portfolio includes AI-assisted educational prototypes that I am reviewing and extending.
+I recently completed my master’s in Computer Science at Rivier University and am based in Beaverton, Oregon. My interests include machine learning, retrieval systems, model evaluation and practical API development. This portfolio brings together educational prototypes and coursework-inspired demonstrations.
 
 ## Selected projects
 
@@ -14,9 +14,9 @@ Based in Beaverton, Oregon. I am building practical skills in machine learning, 
 | [Sleep Quality Prediction](https://github.com/varunburma01/sleep-quality-prediction) | Regression, baseline comparison | Small exploratory external CSV holdout; documented limits |
 | [Healthcare Workflows](https://github.com/varunburma01/healthcare-ai-workflows) | Confirmation-gated simulation | Fictional administrative workflow tests |
 
-Each repository documents setup, tests, limitations and experiment provenance. These are portfolio demonstrations, not production systems. The repositories remain private pending review.
+Each project includes setup instructions, tests and experimental limitations. The repositories are private pending review. Development has included AI assistance, and the projects are educational demonstrations rather than production systems.
 
-## Technologies I am developing
+## Technical focus
 Python · SQL · C · JavaScript · scikit-learn · PyTorch · FastAPI · LangChain · FAISS · GitHub Actions · Docker
 
 ## Education
