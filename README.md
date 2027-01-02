@@ -56,4 +56,4 @@ The repositories include setup instructions, documented experiments, source and 
 
 ## Project context
 
-These are educational portfolio demonstrations and coursework-inspired reconstructions developed with AI assistance. The linked evidence reflects actual project runs; personal reproduction and contributions should be assessed separately. All eleven repositories are public. The roadmap distinguishes implemented demos from future proposals.
+These are educational portfolio demonstrations and coursework-inspired reconstructions developed with AI assistance. The linked evidence records software behavior. See the [contribution record](https://github.com/varunburma01/portfolio-project-roadmap/blob/main/CONTRIBUTIONS.md) for my portfolio direction, coursework context, and project-specific reproduction and extension tasks. All eleven repositories are public. The roadmap distinguishes implemented demos from future proposals.
